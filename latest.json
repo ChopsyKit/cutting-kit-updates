@@ -1,8 +1,8 @@
 {
-  "version": "1.26.2",
-  "notes": "Cleaner looks, tidier panels",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.26.2.json.gz",
-  "sha256": "2d9b805b446cb2eca36bdc913c71a717b213a52c38b06c32de12825719d018ec",
+  "version": "1.26.3",
+  "notes": "Pop-ups that follow the subject",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.26.3.json.gz",
+  "sha256": "0de63d377d52e923850839f5ae6bc416c1911173945ebda8a8e2f896b1787b7e",
   "minShell": 1,
-  "published": "2026-12-07T11:21:16.230Z"
+  "published": "2026-12-07T12:03:58.400Z"
 }
