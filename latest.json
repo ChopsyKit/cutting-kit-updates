@@ -1,8 +1,8 @@
 {
-  "version": "1.26.4",
-  "notes": "Your own profile picture",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.26.4.json.gz",
-  "sha256": "a8874dd40e4fbbade4fa4dd9b70dceea38190a7a5669e1e8f5597b3a34bca3ce",
+  "version": "1.26.5",
+  "notes": "Faster transitions, right where the playhead is",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.26.5.json.gz",
+  "sha256": "c7c38689b7c9819da02d48b2bfad6edfb2559d14f19b646b7feb6d4793d56311",
   "minShell": 1,
-  "published": "2026-12-07T12:29:53.498Z"
+  "published": "2026-12-07T12:42:12.173Z"
 }
