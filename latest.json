@@ -1,8 +1,8 @@
 {
-  "version": "1.26.8",
-  "notes": "Transitions: simple and reliable",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.26.8.json.gz",
-  "sha256": "23c21482d970b5263e9830579757e38654758595ab512f7ca5b3a8a4dce0ac86",
+  "version": "1.26.9",
+  "notes": "Clear when the kit is working, and a quicker flash",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.26.9.json.gz",
+  "sha256": "b38ebbd0801e1a14e4e0f7619b5a2b1599eca44a85111294fba32c66cfec22bd",
   "minShell": 1,
-  "published": "2026-12-07T13:09:10.082Z"
+  "published": "2026-12-07T13:29:43.926Z"
 }
