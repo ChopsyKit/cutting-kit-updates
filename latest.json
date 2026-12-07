@@ -1,8 +1,8 @@
 {
-  "version": "1.26.5",
-  "notes": "Faster transitions, right where the playhead is",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.26.5.json.gz",
-  "sha256": "c7c38689b7c9819da02d48b2bfad6edfb2559d14f19b646b7feb6d4793d56311",
+  "version": "1.26.6",
+  "notes": "Transitions go from one shot to the next again",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.26.6.json.gz",
+  "sha256": "8b006b5ad026b5e2010338ca13da4e08acb7a6967ac0ad340e192a7a32e9cdef",
   "minShell": 1,
-  "published": "2026-12-07T12:42:12.173Z"
+  "published": "2026-12-07T12:53:37.887Z"
 }
