@@ -1,0 +1,8 @@
+{
+  "version": "1.26.0",
+  "notes": "First over-the-air release",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.26.0.json.gz",
+  "sha256": "6786dc86903612aa0fa2b4acb1dbee8e5583f02f7a01a3cae60af0d8096e8da1",
+  "minShell": 1,
+  "published": "2026-12-07T10:57:03.865Z"
+}
