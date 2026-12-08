@@ -1,8 +1,8 @@
 {
-  "version": "1.35.1",
-  "notes": "Choose exactly what to bleep",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.35.1.json.gz",
-  "sha256": "91f350113ae23e6e49dcaae72752ef4e5f952076a9d266c2d061db3bcd94c449",
+  "version": "1.36.0",
+  "notes": "A tidier home screen",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.36.0.json.gz",
+  "sha256": "903aa7a5d1d82f989b7043172f9b2184dd7edaed911121786335f08130637380",
   "minShell": 1,
-  "published": "2026-12-08T23:43:29.603Z"
+  "published": "2026-12-08T23:52:40.406Z"
 }
