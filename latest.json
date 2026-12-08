@@ -1,8 +1,8 @@
 {
-  "version": "1.31.0",
-  "notes": "Smarter Spotify pausing, artwork, tidier home",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.31.0.json.gz",
-  "sha256": "ada8a95012a2f6ded9909078e84a924df6acd9f59538bba36ce332b5f4d4f3fe",
+  "version": "1.32.0",
+  "notes": "Same person in more than one clip, and a header that stays put",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.32.0.json.gz",
+  "sha256": "abdd49835ec2f8029127d907b7dd8c0c0ce59b529840e12e0033cb4a2a0d9e80",
   "minShell": 1,
-  "published": "2026-12-08T21:31:51.727Z"
+  "published": "2026-12-08T21:51:19.384Z"
 }
