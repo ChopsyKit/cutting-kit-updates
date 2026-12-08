@@ -1,8 +1,8 @@
 {
-  "version": "1.33.0",
-  "notes": "Pop-ups you can see, maps, timers and counters",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.33.0.json.gz",
-  "sha256": "c757d76aab8136a9c2b2e68236926bf8697358d28152f47d82380b8bbc160f11",
+  "version": "1.33.1",
+  "notes": "Address suggestions for maps",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.33.1.json.gz",
+  "sha256": "c0f30461af02269bfd14ea25484dc232202402fa69e0ae5592ed58ed3c283502",
   "minShell": 1,
-  "published": "2026-12-08T22:42:48.743Z"
+  "published": "2026-12-08T22:49:40.386Z"
 }
