@@ -1,8 +1,8 @@
 {
-  "version": "1.28.1",
-  "notes": "Snappier Spotify pausing",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.28.1.json.gz",
-  "sha256": "d4873b6e1acb7bb64975e6a067d59ffecc138c16540b367a3dd18ba0af93dfb5",
+  "version": "1.29.0",
+  "notes": "Spotify progress bar",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.29.0.json.gz",
+  "sha256": "eea9fd6058da552d01ab36fbbad286c2b266284e7880feb89a6ef3fd2d2e50d8",
   "minShell": 1,
-  "published": "2026-12-08T21:12:17.019Z"
+  "published": "2026-12-08T21:13:54.049Z"
 }
