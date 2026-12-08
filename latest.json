@@ -1,8 +1,8 @@
 {
-  "version": "1.27.0",
-  "notes": "Faster transitions and transcribing",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.27.0.json.gz",
-  "sha256": "a6193617bac768f765c26bb7f440cbef682a542ccb7411abbeb284a0530da042",
+  "version": "1.28.0",
+  "notes": "Spotify controller (Mac)",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.28.0.json.gz",
+  "sha256": "cdc25c2580d805d7121de46a914b6aebec520097f9947b8a9dba1420e009ba7c",
   "minShell": 1,
-  "published": "2026-12-08T20:54:00.534Z"
+  "published": "2026-12-08T21:07:16.517Z"
 }
