@@ -1,8 +1,8 @@
 {
-  "version": "1.35.0",
-  "notes": "New Censor tool, plus more hits and UI sounds",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.35.0.json.gz",
-  "sha256": "89f69d924f603cd5ef11a865cdcbb0945afe6ec99bd2b4b2cf84c48288d7729a",
+  "version": "1.35.1",
+  "notes": "Choose exactly what to bleep",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.35.1.json.gz",
+  "sha256": "91f350113ae23e6e49dcaae72752ef4e5f952076a9d266c2d061db3bcd94c449",
   "minShell": 1,
-  "published": "2026-12-08T23:39:49.413Z"
+  "published": "2026-12-08T23:43:29.603Z"
 }
