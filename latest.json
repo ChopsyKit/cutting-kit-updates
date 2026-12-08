@@ -1,8 +1,8 @@
 {
-  "version": "1.30.0",
-  "notes": "See caption effects before you pick",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.30.0.json.gz",
-  "sha256": "21918d38e4bbb1752d19c31e8b2c50b195c0544c61bb9384431c1fd05507c3a1",
+  "version": "1.31.0",
+  "notes": "Smarter Spotify pausing, artwork, tidier home",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.31.0.json.gz",
+  "sha256": "ada8a95012a2f6ded9909078e84a924df6acd9f59538bba36ce332b5f4d4f3fe",
   "minShell": 1,
-  "published": "2026-12-08T21:23:22.568Z"
+  "published": "2026-12-08T21:31:51.727Z"
 }
