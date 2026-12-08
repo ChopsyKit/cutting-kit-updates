@@ -1,8 +1,8 @@
 {
-  "version": "1.36.0",
-  "notes": "A tidier home screen",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.36.0.json.gz",
-  "sha256": "903aa7a5d1d82f989b7043172f9b2184dd7edaed911121786335f08130637380",
+  "version": "1.36.1",
+  "notes": "Choose where arrows come from",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.36.1.json.gz",
+  "sha256": "a9ccae067dcdb5e56f60ed8aba0e4733ab6abcb0e6609612576842d7e6547ed6",
   "minShell": 1,
-  "published": "2026-12-08T23:52:40.406Z"
+  "published": "2026-12-08T23:58:11.589Z"
 }
