@@ -1,8 +1,8 @@
 {
-  "version": "1.33.2",
-  "notes": "Outline colour for text pops",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.33.2.json.gz",
-  "sha256": "4eaf4ab1d681ecfc18d612aaa1076155666e69e2d21cabb2d503248d81c35347",
+  "version": "1.33.3",
+  "notes": "Text pop outline colour, and no emoji picked to start",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.33.3.json.gz",
+  "sha256": "6ffec957d9defe97915a8c88d64225b4b7aba8b430520bdf14508cc8e77e2e3b",
   "minShell": 1,
-  "published": "2026-12-08T23:03:03.372Z"
+  "published": "2026-12-08T23:03:32.327Z"
 }
