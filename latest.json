@@ -1,8 +1,8 @@
 {
-  "version": "1.34.0",
-  "notes": "Rights check in Mistake Detector",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.34.0.json.gz",
-  "sha256": "a64098ab09feac286aa4ce926c9923554d0d7b7c076615b77a6d10b4d6c0bedd",
+  "version": "1.35.0",
+  "notes": "New Censor tool, plus more hits and UI sounds",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.35.0.json.gz",
+  "sha256": "89f69d924f603cd5ef11a865cdcbb0945afe6ec99bd2b4b2cf84c48288d7729a",
   "minShell": 1,
-  "published": "2026-12-08T23:15:50.764Z"
+  "published": "2026-12-08T23:39:49.413Z"
 }
