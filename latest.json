@@ -1,8 +1,8 @@
 {
-  "version": "1.49.0",
-  "notes": "Timelines, and custom graphics in Matey Motion",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.49.0.json.gz",
-  "sha256": "fb6d7158e4c972413a43e0f964189f7b894f4800e0faa765b2503ecb0d1667e1",
+  "version": "1.49.1",
+  "notes": "Custom graphics: arrows that point properly",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.49.1.json.gz",
+  "sha256": "2d8b4ba3b44d0eeacadbc7ce19f60d202d8eb815677ab1057f5806dc6a7df6c2",
   "minShell": 1,
-  "published": "2026-12-09T14:26:47.215Z"
+  "published": "2026-12-09T14:52:48.988Z"
 }
