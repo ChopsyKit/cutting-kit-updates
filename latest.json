@@ -1,8 +1,8 @@
 {
-  "version": "1.43.0",
-  "notes": "Matey Motion gets eyes (and a lot more)",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.43.0.json.gz",
-  "sha256": "962c1ab976398ddf92eff602559e0b161554d2f6fc060f2b62a4c24bacba94b2",
+  "version": "1.44.0",
+  "notes": "Headline and body styling in Matey Motion",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.44.0.json.gz",
+  "sha256": "794f3992f73beddb97d1d6b51ac6973900ef18a9e18d0a67fa45c82eff89f5b0",
   "minShell": 1,
-  "published": "2026-12-09T11:37:47.133Z"
+  "published": "2026-12-09T11:42:24.156Z"
 }
