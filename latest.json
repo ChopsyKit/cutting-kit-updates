@@ -1,8 +1,8 @@
 {
-  "version": "1.40.0",
-  "notes": "Easing and animation speed",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.40.0.json.gz",
-  "sha256": "3f7c5606f2ee26f4557463363999ea41da522cd7f4907ae539603dec2a82287e",
+  "version": "1.41.0",
+  "notes": "Matey Motion: edit graphics straight from the timeline",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.41.0.json.gz",
+  "sha256": "1c0d103db80eeb579b981ed506eab030d23b012e6eee6a577bf07dcfa3110711",
   "minShell": 1,
-  "published": "2026-12-09T11:06:39.683Z"
+  "published": "2026-12-09T11:12:13.048Z"
 }
