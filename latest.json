@@ -1,8 +1,8 @@
 {
-  "version": "1.50.0",
-  "notes": "New tool: Easy Multi-cam",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.50.0.json.gz",
-  "sha256": "e5139f0a8e1fc95935fbe4c3ad2c246ff99eeb94b5dddf27e884aa431defe9d3",
+  "version": "1.51.0",
+  "notes": "Matey Motion: split screen, picture in picture, transitions and combinations",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.51.0.json.gz",
+  "sha256": "51f43c949aa532771848795f6f310a9ffa75001380b12171bfdba4056e34ee77",
   "minShell": 1,
-  "published": "2026-12-09T15:13:58.534Z"
+  "published": "2026-12-09T23:40:48.176Z"
 }
