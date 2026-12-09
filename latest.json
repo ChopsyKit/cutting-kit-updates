@@ -1,8 +1,8 @@
 {
-  "version": "1.46.0",
-  "notes": "Matey Motion can use everything in the Pop-up Creator",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.46.0.json.gz",
-  "sha256": "5bc3afb50ad8c48a57af54f3fc301d935c9c5273951cc1ca8a7baafed936cb72",
+  "version": "1.47.0",
+  "notes": "Multiple Subjects: who's who with pictures",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.47.0.json.gz",
+  "sha256": "60161001403bbdc8ddafb0e6383f237aeb15a5121dbd144155b75ec93edc5d9d",
   "minShell": 1,
-  "published": "2026-12-09T12:02:01.286Z"
+  "published": "2026-12-09T12:03:52.278Z"
 }
