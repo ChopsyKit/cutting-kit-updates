@@ -1,8 +1,8 @@
 {
-  "version": "1.37.0",
-  "notes": "Censor: pick on screen or bleeps first; sound previews with a playhead",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.37.0.json.gz",
-  "sha256": "1629495ca73344def769f6386b71beb1e94de7b81a3b8c79386f6b58a62871ae",
+  "version": "1.38.0",
+  "notes": "New Stabilise tool: smooth the camera, or lock onto an object",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.38.0.json.gz",
+  "sha256": "46fe6aa301c160f292b3591946b20702f03cb5d4f589a95149366972072840cd",
   "minShell": 1,
-  "published": "2026-12-09T00:21:47.753Z"
+  "published": "2026-12-09T00:43:23.942Z"
 }
