@@ -1,8 +1,8 @@
 {
-  "version": "1.42.0",
-  "notes": "Volume for graphics' sound effects",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.42.0.json.gz",
-  "sha256": "a4a658bb337c297a697da61dc1beaf93afd946c10356738e03220ee504b6aa1c",
+  "version": "1.43.0",
+  "notes": "Matey Motion gets eyes (and a lot more)",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.43.0.json.gz",
+  "sha256": "962c1ab976398ddf92eff602559e0b161554d2f6fc060f2b62a4c24bacba94b2",
   "minShell": 1,
-  "published": "2026-12-09T11:15:50.224Z"
+  "published": "2026-12-09T11:37:47.133Z"
 }
