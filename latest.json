@@ -1,8 +1,8 @@
 {
-  "version": "1.38.0",
-  "notes": "New Stabilise tool: smooth the camera, or lock onto an object",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.38.0.json.gz",
-  "sha256": "46fe6aa301c160f292b3591946b20702f03cb5d4f589a95149366972072840cd",
+  "version": "1.38.1",
+  "notes": "Tool descriptions on hover",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.38.1.json.gz",
+  "sha256": "4476e64d700b12edfc0d426f02e8a2074bb53325b78680a04f1afd5c9e3fa083",
   "minShell": 1,
-  "published": "2026-12-09T00:43:23.942Z"
+  "published": "2026-12-09T00:52:45.483Z"
 }
