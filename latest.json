@@ -1,8 +1,8 @@
 {
-  "version": "1.48.0",
-  "notes": "Footage Organiser: sort by clapperboard",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.48.0.json.gz",
-  "sha256": "154d427587bc123d88758fceb49c28ff875d4e29ddfda777e957ba072a57b386",
+  "version": "1.48.1",
+  "notes": "Updates show up straight away",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.48.1.json.gz",
+  "sha256": "b0942b38881027446e647b74969cca007a427cd38d50c625b1f00ce7088ef34f",
   "minShell": 1,
-  "published": "2026-12-09T13:39:04.923Z"
+  "published": "2026-12-09T13:43:30.871Z"
 }
