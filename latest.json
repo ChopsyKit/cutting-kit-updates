@@ -1,8 +1,8 @@
 {
-  "version": "1.45.0",
-  "notes": "Matey Motion: easier to follow",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.45.0.json.gz",
-  "sha256": "d7168ac2d90e345a1ee115414d1af00dbd1c2e437aed619048e5dd06c8cf6686",
+  "version": "1.46.0",
+  "notes": "Matey Motion can use everything in the Pop-up Creator",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.46.0.json.gz",
+  "sha256": "5bc3afb50ad8c48a57af54f3fc301d935c9c5273951cc1ca8a7baafed936cb72",
   "minShell": 1,
-  "published": "2026-12-09T11:50:37.877Z"
+  "published": "2026-12-09T12:02:01.286Z"
 }
