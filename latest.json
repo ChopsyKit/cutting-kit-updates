@@ -1,8 +1,8 @@
 {
-  "version": "1.36.1",
-  "notes": "Choose where arrows come from",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.36.1.json.gz",
-  "sha256": "a9ccae067dcdb5e56f60ed8aba0e4733ab6abcb0e6609612576842d7e6547ed6",
+  "version": "1.36.2",
+  "notes": "Updates arrive sooner",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.36.2.json.gz",
+  "sha256": "28b68b60e56383d7a68ce3788bb91653b57c9f0307fb6aa4aeafc4e1487f57ff",
   "minShell": 1,
-  "published": "2026-12-08T23:58:11.589Z"
+  "published": "2026-12-09T00:00:07.355Z"
 }
