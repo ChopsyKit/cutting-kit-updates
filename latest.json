@@ -1,8 +1,8 @@
 {
-  "version": "1.48.1",
-  "notes": "Updates show up straight away",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.48.1.json.gz",
-  "sha256": "b0942b38881027446e647b74969cca007a427cd38d50c625b1f00ce7088ef34f",
+  "version": "1.49.0",
+  "notes": "Timelines, and custom graphics in Matey Motion",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.49.0.json.gz",
+  "sha256": "fb6d7158e4c972413a43e0f964189f7b894f4800e0faa765b2503ecb0d1667e1",
   "minShell": 1,
-  "published": "2026-12-09T13:43:30.871Z"
+  "published": "2026-12-09T14:26:47.215Z"
 }
