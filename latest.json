@@ -1,8 +1,8 @@
 {
-  "version": "1.39.0",
-  "notes": "New tool: Matey Motion",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.39.0.json.gz",
-  "sha256": "247c6a73828bee8b89086f5f7e224a3e259321129edbf9e0c9fbf5959455d423",
+  "version": "1.40.0",
+  "notes": "Easing and animation speed",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.40.0.json.gz",
+  "sha256": "3f7c5606f2ee26f4557463363999ea41da522cd7f4907ae539603dec2a82287e",
   "minShell": 1,
-  "published": "2026-12-09T10:59:43.185Z"
+  "published": "2026-12-09T11:06:39.683Z"
 }
