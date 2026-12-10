@@ -1,8 +1,8 @@
 {
-  "version": "1.57.0",
-  "notes": "Matey Motion goes premium",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.57.0.json.gz",
-  "sha256": "da115a5f7ae71d12a0c5efd7b464a0f5aa383f91a18a299e460ef7e469424c61",
+  "version": "1.58.0",
+  "notes": "Matey Motion: scenes built by Claude",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.58.0.json.gz",
+  "sha256": "c31912badaacb8b6d319355be949b5eb55c079caa955b7cf28f55f89d2f7e586",
   "minShell": 1,
-  "published": "2026-12-10T13:23:56.935Z"
+  "published": "2026-12-10T13:40:54.843Z"
 }
