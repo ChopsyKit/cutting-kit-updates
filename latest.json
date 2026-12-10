@@ -1,8 +1,8 @@
 {
-  "version": "1.55.0",
-  "notes": "Ultra Animator: polished 3D animations made in Blender",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.55.0.json.gz",
-  "sha256": "17420fbf8d336eada4c6f2772f9218aed2abb74040531902aab3e4b531897345",
+  "version": "1.56.0",
+  "notes": "Ask a question, and Matey's new transitions",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.0.json.gz",
+  "sha256": "ab064a79f945e3056db8a7f67ae94cd6550707e4dcbd2359d83fba05f33a1d0a",
   "minShell": 1,
-  "published": "2026-12-10T02:47:01.178Z"
+  "published": "2026-12-10T02:58:49.359Z"
 }
