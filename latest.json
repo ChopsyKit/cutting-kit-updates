@@ -1,8 +1,8 @@
 {
-  "version": "1.52.0",
-  "notes": "Backgrounds tool, info panels and video types in Matey",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.52.0.json.gz",
-  "sha256": "6e59396be44a63e8b315acde6578cce98606335c22e3d786ec14128c14f53384",
+  "version": "1.52.1",
+  "notes": "Hex colour picker and typeable sliders",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.52.1.json.gz",
+  "sha256": "c6337dd01637f217e866b45306f4c239f9951d69a0059f5763898f26d1e72f6d",
   "minShell": 1,
-  "published": "2026-12-10T00:29:17.430Z"
+  "published": "2026-12-10T00:48:49.114Z"
 }
