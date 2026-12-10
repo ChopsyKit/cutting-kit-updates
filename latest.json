@@ -1,8 +1,8 @@
 {
-  "version": "1.61.0",
-  "notes": "Matey Motion: simpler choices",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.61.0.json.gz",
-  "sha256": "1455057a169be07e84032674f6233fb3111ab29e8434e79cc052ee43deae7f5d",
+  "version": "1.62.0",
+  "notes": "Matey Motion: highlighted words your way",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.62.0.json.gz",
+  "sha256": "ab35a53a4eba4bfd96cd4908f9ff9ae664ebf9d9d84f5e4fa354c5021dc8010a",
   "minShell": 1,
-  "published": "2026-12-10T16:13:45.089Z"
+  "published": "2026-12-10T16:33:43.158Z"
 }
