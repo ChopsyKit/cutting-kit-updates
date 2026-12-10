@@ -1,8 +1,8 @@
 {
-  "version": "1.56.2",
-  "notes": "Simpler tool badges",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.2.json.gz",
-  "sha256": "230edc58b7bf6950bd466dc2cc764dca1db4004fc5082c1b14c74d746e98816b",
+  "version": "1.56.3",
+  "notes": "Name the people in Multiple Subjects",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.3.json.gz",
+  "sha256": "0d140c92cf89d2aeb6da72dd601552ec98969c79fcbef4ee07df930dc65bf2b2",
   "minShell": 1,
-  "published": "2026-12-10T03:08:22.587Z"
+  "published": "2026-12-10T10:27:00.979Z"
 }
