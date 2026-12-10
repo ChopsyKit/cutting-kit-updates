@@ -1,8 +1,8 @@
 {
-  "version": "1.56.0",
-  "notes": "Ask a question, and Matey's new transitions",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.0.json.gz",
-  "sha256": "ab064a79f945e3056db8a7f67ae94cd6550707e4dcbd2359d83fba05f33a1d0a",
+  "version": "1.56.1",
+  "notes": "Ultra Animator: see-through or with a background",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.1.json.gz",
+  "sha256": "75ed905046d4e186fe5164ac0336a2e75a5ea34efe371eb4b16a35be0bb17dce",
   "minShell": 1,
-  "published": "2026-12-10T02:58:49.359Z"
+  "published": "2026-12-10T03:04:22.056Z"
 }
