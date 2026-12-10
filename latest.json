@@ -1,8 +1,8 @@
 {
-  "version": "1.56.1",
-  "notes": "Ultra Animator: see-through or with a background",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.1.json.gz",
-  "sha256": "75ed905046d4e186fe5164ac0336a2e75a5ea34efe371eb4b16a35be0bb17dce",
+  "version": "1.56.2",
+  "notes": "Simpler tool badges",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.2.json.gz",
+  "sha256": "230edc58b7bf6950bd466dc2cc764dca1db4004fc5082c1b14c74d746e98816b",
   "minShell": 1,
-  "published": "2026-12-10T03:04:22.056Z"
+  "published": "2026-12-10T03:08:22.587Z"
 }
