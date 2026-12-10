@@ -1,8 +1,8 @@
 {
-  "version": "1.52.1",
-  "notes": "Hex colour picker and typeable sliders",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.52.1.json.gz",
-  "sha256": "c6337dd01637f217e866b45306f4c239f9951d69a0059f5763898f26d1e72f6d",
+  "version": "1.53.0",
+  "notes": "Branding",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.53.0.json.gz",
+  "sha256": "b6139fc411d624c33fe4055712c44304f8c906b471c900304844564332debea3",
   "minShell": 1,
-  "published": "2026-12-10T00:48:49.114Z"
+  "published": "2026-12-10T00:54:20.036Z"
 }
