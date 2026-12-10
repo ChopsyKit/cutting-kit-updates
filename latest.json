@@ -1,8 +1,8 @@
 {
-  "version": "1.59.0",
-  "notes": "Matey Motion: five steps, and choose how each idea is made",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.59.0.json.gz",
-  "sha256": "4f4c935f1289df23dfc567d5a996c2d8164f56d1a57b2d71ecc312aa0a7e13af",
+  "version": "1.60.0",
+  "notes": "Matey Motion: it makes, you approve",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.60.0.json.gz",
+  "sha256": "5ae51ad81653ebf08ebd6818e05df8989abece1db957d8493ffa96d9a6027c2e",
   "minShell": 1,
-  "published": "2026-12-10T14:03:51.138Z"
+  "published": "2026-12-10T14:15:37.614Z"
 }
