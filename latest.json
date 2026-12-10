@@ -1,8 +1,8 @@
 {
-  "version": "1.56.4",
-  "notes": "Get to the Meat: load the real brief",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.4.json.gz",
-  "sha256": "a5ef5b2892c98bf71474befe9063552844636a7a9b33e98f4ae741a0704922db",
+  "version": "1.56.5",
+  "notes": "Matey Motion fix",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.5.json.gz",
+  "sha256": "18eabbd83e526c403077e64bd6062cf4a72b59fc476b2e30bddfdf41cfaa9a73",
   "minShell": 1,
-  "published": "2026-12-10T10:46:23.842Z"
+  "published": "2026-12-10T11:05:41.476Z"
 }
