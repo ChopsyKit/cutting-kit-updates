@@ -1,8 +1,8 @@
 {
-  "version": "1.60.0",
-  "notes": "Matey Motion: it makes, you approve",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.60.0.json.gz",
-  "sha256": "5ae51ad81653ebf08ebd6818e05df8989abece1db957d8493ffa96d9a6027c2e",
+  "version": "1.60.1",
+  "notes": "Matey Motion: Start again",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.60.1.json.gz",
+  "sha256": "fe7893f73951d186ec66bbe3c7a0de00f9cd771a12dbcb63f2af37965f80b621",
   "minShell": 1,
-  "published": "2026-12-10T14:15:37.614Z"
+  "published": "2026-12-10T15:51:38.421Z"
 }
