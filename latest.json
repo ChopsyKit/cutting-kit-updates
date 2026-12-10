@@ -1,8 +1,8 @@
 {
-  "version": "1.63.0",
-  "notes": "Matey Motion: scenes over your live clip",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.63.0.json.gz",
-  "sha256": "3880e41eabf1c3a1bc5dc131e1681085d9a178bf630bcd0253abff0b3c634eb6",
+  "version": "1.63.1",
+  "notes": "Matey Motion: fonts and colours where you'd look",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.63.1.json.gz",
+  "sha256": "d0595a05f2e93ee425fbaeb30d3a920663ea0b5d2a7a1748e073e02da9cc2d6d",
   "minShell": 1,
-  "published": "2026-12-10T16:51:20.750Z"
+  "published": "2026-12-10T17:03:45.253Z"
 }
