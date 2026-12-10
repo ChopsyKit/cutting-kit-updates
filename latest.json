@@ -1,8 +1,8 @@
 {
-  "version": "1.65.0",
-  "notes": "Faceless Video: straight from your timeline",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.65.0.json.gz",
-  "sha256": "1802020750cc62b49f736abde0b6359d7287881645a95190aa9e3dbb4650e152",
+  "version": "1.66.0",
+  "notes": "Matey Motion and Faceless Video: Bart's motion graphics skills built in",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.66.0.json.gz",
+  "sha256": "b6f2485ce495cc144b7da1ceee5778b5deae974a84b4180fd00d4d735a0d3c2c",
   "minShell": 1,
-  "published": "2026-12-10T17:50:07.615Z"
+  "published": "2026-12-10T18:50:26.067Z"
 }
