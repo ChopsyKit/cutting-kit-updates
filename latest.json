@@ -1,8 +1,8 @@
 {
-  "version": "1.58.1",
-  "notes": "Ultra Animator: no more flicker",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.58.1.json.gz",
-  "sha256": "cb5174e1a127ac56e3fbc22e3cd56709587dde0f99cf009739abefd2378e5c2c",
+  "version": "1.59.0",
+  "notes": "Matey Motion: five steps, and choose how each idea is made",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.59.0.json.gz",
+  "sha256": "4f4c935f1289df23dfc567d5a996c2d8164f56d1a57b2d71ecc312aa0a7e13af",
   "minShell": 1,
-  "published": "2026-12-10T13:52:33.807Z"
+  "published": "2026-12-10T14:03:51.138Z"
 }
