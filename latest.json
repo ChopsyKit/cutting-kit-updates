@@ -1,8 +1,8 @@
 {
-  "version": "1.67.0",
-  "notes": "Matey Motion and Faceless Video: the HyperFrames catalog and GSAP",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.67.0.json.gz",
-  "sha256": "79d6ac4b2588d83df48eaa5cb2b9b5b60db8d90ec6a0ec66cea7e84084328d1a",
+  "version": "1.67.1",
+  "notes": "Matey Motion and Faceless Video: app lookalikes",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.67.1.json.gz",
+  "sha256": "2b83f45a4a24b4ab41316e056b74953acb9c9107f1bb3ba36955079e72350145",
   "minShell": 1,
-  "published": "2026-12-10T19:36:59.188Z"
+  "published": "2026-12-10T19:47:48.398Z"
 }
