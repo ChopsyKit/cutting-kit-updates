@@ -1,8 +1,8 @@
 {
-  "version": "1.56.10",
-  "notes": "Counter labels fixed",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.10.json.gz",
-  "sha256": "558d77591f0f5b9bee5c538e702acd179a72a833d61fae94a0eb0633458bdd1d",
+  "version": "1.57.0",
+  "notes": "Matey Motion goes premium",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.57.0.json.gz",
+  "sha256": "da115a5f7ae71d12a0c5efd7b464a0f5aa383f91a18a299e460ef7e469424c61",
   "minShell": 1,
-  "published": "2026-12-10T13:00:18.777Z"
+  "published": "2026-12-10T13:23:56.935Z"
 }
