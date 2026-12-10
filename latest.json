@@ -1,8 +1,8 @@
 {
-  "version": "1.66.0",
-  "notes": "Matey Motion and Faceless Video: Bart's motion graphics skills built in",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.66.0.json.gz",
-  "sha256": "b6f2485ce495cc144b7da1ceee5778b5deae974a84b4180fd00d4d735a0d3c2c",
+  "version": "1.67.0",
+  "notes": "Matey Motion and Faceless Video: the HyperFrames catalog and GSAP",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.67.0.json.gz",
+  "sha256": "79d6ac4b2588d83df48eaa5cb2b9b5b60db8d90ec6a0ec66cea7e84084328d1a",
   "minShell": 1,
-  "published": "2026-12-10T18:50:26.067Z"
+  "published": "2026-12-10T19:36:59.188Z"
 }
