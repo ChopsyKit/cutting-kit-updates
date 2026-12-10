@@ -1,8 +1,8 @@
 {
-  "version": "1.60.1",
-  "notes": "Matey Motion: Start again",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.60.1.json.gz",
-  "sha256": "fe7893f73951d186ec66bbe3c7a0de00f9cd771a12dbcb63f2af37965f80b621",
+  "version": "1.60.2",
+  "notes": "Matey Motion: Scene switched back on",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.60.2.json.gz",
+  "sha256": "e4a850ec10d4e8ca1dba282c1030784716c022603be5a5e6b0e8ad4dfb932b63",
   "minShell": 1,
-  "published": "2026-12-10T15:51:38.421Z"
+  "published": "2026-12-10T16:06:45.407Z"
 }
