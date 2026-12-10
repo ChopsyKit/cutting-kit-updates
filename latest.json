@@ -1,8 +1,8 @@
 {
-  "version": "1.54.0",
-  "notes": "Sounds stay with their graphics, and a tidier What's new",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.54.0.json.gz",
-  "sha256": "ea645f78cc451859bcb112a7ed4c36c806614726fdd390f75af66af99c301fa5",
+  "version": "1.55.0",
+  "notes": "Ultra Animator: polished 3D animations made in Blender",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.55.0.json.gz",
+  "sha256": "17420fbf8d336eada4c6f2772f9218aed2abb74040531902aab3e4b531897345",
   "minShell": 1,
-  "published": "2026-12-10T01:30:17.821Z"
+  "published": "2026-12-10T02:47:01.178Z"
 }
