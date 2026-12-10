@@ -1,8 +1,8 @@
 {
-  "version": "1.51.0",
-  "notes": "Matey Motion: split screen, picture in picture, transitions and combinations",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.51.0.json.gz",
-  "sha256": "51f43c949aa532771848795f6f310a9ffa75001380b12171bfdba4056e34ee77",
+  "version": "1.52.0",
+  "notes": "Backgrounds tool, info panels and video types in Matey",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.52.0.json.gz",
+  "sha256": "6e59396be44a63e8b315acde6578cce98606335c22e3d786ec14128c14f53384",
   "minShell": 1,
-  "published": "2026-12-09T23:40:48.176Z"
+  "published": "2026-12-10T00:29:17.430Z"
 }
