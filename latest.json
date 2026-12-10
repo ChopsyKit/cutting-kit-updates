@@ -1,8 +1,8 @@
 {
-  "version": "1.67.1",
-  "notes": "Matey Motion and Faceless Video: app lookalikes",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.67.1.json.gz",
-  "sha256": "2b83f45a4a24b4ab41316e056b74953acb9c9107f1bb3ba36955079e72350145",
+  "version": "1.68.0",
+  "notes": "Ultra Animator: 3D or 2D, and background work pinned to the top",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.68.0.json.gz",
+  "sha256": "ef2432f9c88d938a848daa7dd932a070a91b8e6588772ed20e0032ef04d71e28",
   "minShell": 1,
-  "published": "2026-12-10T19:47:48.398Z"
+  "published": "2026-12-10T20:58:52.293Z"
 }
