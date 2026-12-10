@@ -1,8 +1,8 @@
 {
-  "version": "1.56.8",
-  "notes": "Cancel anything",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.8.json.gz",
-  "sha256": "e2e4ea7306a5f50c38d005878dc942e031da6b47a14be093bfa6a07516f84f1a",
+  "version": "1.56.9",
+  "notes": "Matey Motion: no more doubled-up graphics",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.9.json.gz",
+  "sha256": "6f44c4110e05b57db1c26ac868237d4f152f3f13e917a3df334167c4e45fb614",
   "minShell": 1,
-  "published": "2026-12-10T11:36:44.589Z"
+  "published": "2026-12-10T12:01:21.814Z"
 }
