@@ -1,8 +1,8 @@
 {
-  "version": "1.58.0",
-  "notes": "Matey Motion: scenes built by Claude",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.58.0.json.gz",
-  "sha256": "c31912badaacb8b6d319355be949b5eb55c079caa955b7cf28f55f89d2f7e586",
+  "version": "1.58.1",
+  "notes": "Ultra Animator: no more flicker",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.58.1.json.gz",
+  "sha256": "cb5174e1a127ac56e3fbc22e3cd56709587dde0f99cf009739abefd2378e5c2c",
   "minShell": 1,
-  "published": "2026-12-10T13:40:54.843Z"
+  "published": "2026-12-10T13:52:33.807Z"
 }
