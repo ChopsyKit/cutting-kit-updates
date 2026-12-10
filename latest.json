@@ -1,8 +1,8 @@
 {
-  "version": "1.69.0",
-  "notes": "Better sound design across the kit",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.69.0.json.gz",
-  "sha256": "a285440572061e69a2e0257c371dfc52154deb4098ba3304ebb5c7b7b9356467",
+  "version": "1.69.1",
+  "notes": "Faceless Video: each shot's sound linked to its shot",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.69.1.json.gz",
+  "sha256": "e7e34cbfe20133fddd05e9d5bff0d1b1d59994a311702b28c287222a3d486bfe",
   "minShell": 1,
-  "published": "2026-12-10T21:32:11.307Z"
+  "published": "2026-12-10T21:39:38.671Z"
 }
