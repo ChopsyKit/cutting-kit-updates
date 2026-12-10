@@ -1,8 +1,8 @@
 {
-  "version": "1.56.6",
-  "notes": "Graphics sized properly on vertical video",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.6.json.gz",
-  "sha256": "9de7b5d02f5212f62a28324bcefbe92e5f221dfbc54b00350479f84f8bbca236",
+  "version": "1.56.7",
+  "notes": "Ultra Animator on vertical video",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.7.json.gz",
+  "sha256": "396ac0a34380d0b810343d71f8b6b0c417ba9ebd8e22e72f60cecc5156c99302",
   "minShell": 1,
-  "published": "2026-12-10T11:17:39.536Z"
+  "published": "2026-12-10T11:26:38.155Z"
 }
