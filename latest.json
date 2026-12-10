@@ -1,8 +1,8 @@
 {
-  "version": "1.68.0",
-  "notes": "Ultra Animator: 3D or 2D, and background work pinned to the top",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.68.0.json.gz",
-  "sha256": "ef2432f9c88d938a848daa7dd932a070a91b8e6588772ed20e0032ef04d71e28",
+  "version": "1.69.0",
+  "notes": "Better sound design across the kit",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.69.0.json.gz",
+  "sha256": "a285440572061e69a2e0257c371dfc52154deb4098ba3304ebb5c7b7b9356467",
   "minShell": 1,
-  "published": "2026-12-10T20:58:52.293Z"
+  "published": "2026-12-10T21:32:11.307Z"
 }
