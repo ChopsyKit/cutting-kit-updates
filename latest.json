@@ -1,8 +1,8 @@
 {
-  "version": "1.63.1",
-  "notes": "Matey Motion: fonts and colours where you'd look",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.63.1.json.gz",
-  "sha256": "d0595a05f2e93ee425fbaeb30d3a920663ea0b5d2a7a1748e073e02da9cc2d6d",
+  "version": "1.64.0",
+  "notes": "New: Faceless Video",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.64.0.json.gz",
+  "sha256": "6124a105a5c48df489818924bd42938517367e1abb0964516998d05e696e03a6",
   "minShell": 1,
-  "published": "2026-12-10T17:03:45.253Z"
+  "published": "2026-12-10T17:14:44.063Z"
 }
