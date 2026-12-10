@@ -1,8 +1,8 @@
 {
-  "version": "1.56.5",
-  "notes": "Matey Motion fix",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.5.json.gz",
-  "sha256": "18eabbd83e526c403077e64bd6062cf4a72b59fc476b2e30bddfdf41cfaa9a73",
+  "version": "1.56.6",
+  "notes": "Graphics sized properly on vertical video",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.56.6.json.gz",
+  "sha256": "9de7b5d02f5212f62a28324bcefbe92e5f221dfbc54b00350479f84f8bbca236",
   "minShell": 1,
-  "published": "2026-12-10T11:05:41.476Z"
+  "published": "2026-12-10T11:17:39.536Z"
 }
