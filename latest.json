@@ -1,8 +1,8 @@
 {
-  "version": "1.53.2",
-  "notes": "Branding applies everywhere, and says so",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.53.2.json.gz",
-  "sha256": "c90980cc4bec7e92419ab7c3837f6512a6641f9511118d88dd280b323fa5bca5",
+  "version": "1.53.3",
+  "notes": "Brand fonts and every colour on brand",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.53.3.json.gz",
+  "sha256": "35c645e8320d5a6e9118f30276cafc97de7f3ee512a481686853f38b488ff9f2",
   "minShell": 1,
-  "published": "2026-12-10T01:10:47.331Z"
+  "published": "2026-12-10T01:18:57.484Z"
 }
