@@ -1,8 +1,8 @@
 {
-  "version": "1.69.4",
-  "notes": "Fix: classic pop-ups fit the frame, and highlighted words work",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.69.4.json.gz",
-  "sha256": "5a71d19e117268d71dbedbf8dbc5b669acfae7c4543d64d4445424de10594482",
+  "version": "1.70.0",
+  "notes": "Matey Motion: Render and replace",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.70.0.json.gz",
+  "sha256": "c94d00f192bc239868780aef33191ef9d6851caace00ff398a9c9f9149b226ab",
   "minShell": 1,
-  "published": "2026-12-11T10:48:12.244Z"
+  "published": "2026-12-11T11:03:15.681Z"
 }
