@@ -1,8 +1,8 @@
 {
-  "version": "1.71.0",
-  "notes": "Animated Captions: lines on screen, and add or remove lines",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.71.0.json.gz",
-  "sha256": "e7161f01e7f88ef86d66ba829a931402d88a41a0464c473b7aa73403965f5419",
+  "version": "1.71.1",
+  "notes": "Fix: Fix caption text follows the playhead again",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.71.1.json.gz",
+  "sha256": "b3e9989c45f406f4f6b54e0bc4605ea8bd59c7d2a0a223e054b760c4b3efc1f0",
   "minShell": 1,
-  "published": "2026-12-11T12:35:41.919Z"
+  "published": "2026-12-11T12:45:09.203Z"
 }
