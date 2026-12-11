@@ -1,8 +1,8 @@
 {
-  "version": "1.72.0",
-  "notes": "Animated Captions: Render as new layer",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.72.0.json.gz",
-  "sha256": "f3a76f40139193dd4c689aeb79d79bdfa5172b410ef228a16b74328bb5433e8d",
+  "version": "1.73.0",
+  "notes": "No more blur behind scenes, and ALL CAPS in your brand",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.73.0.json.gz",
+  "sha256": "c29dd830d1e21192caeeddfd51a67b67a2468893f8fc6245762a354fa4ab5039",
   "minShell": 1,
-  "published": "2026-12-11T13:02:00.744Z"
+  "published": "2026-12-11T15:32:46.634Z"
 }
