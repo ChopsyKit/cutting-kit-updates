@@ -1,8 +1,8 @@
 {
-  "version": "1.71.2",
-  "notes": "Fix: the playing caption stays in the middle of Fix caption text",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.71.2.json.gz",
-  "sha256": "d3b2fa097d770ba8f7e7c80f6b57ebc526e0727b8e2ee8cfd3376305b0a02162",
+  "version": "1.72.0",
+  "notes": "Animated Captions: Render as new layer",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.72.0.json.gz",
+  "sha256": "f3a76f40139193dd4c689aeb79d79bdfa5172b410ef228a16b74328bb5433e8d",
   "minShell": 1,
-  "published": "2026-12-11T12:56:05.568Z"
+  "published": "2026-12-11T13:02:00.744Z"
 }
