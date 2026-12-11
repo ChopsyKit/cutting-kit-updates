@@ -1,8 +1,8 @@
 {
-  "version": "1.69.1",
-  "notes": "Faceless Video: each shot's sound linked to its shot",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.69.1.json.gz",
-  "sha256": "e7e34cbfe20133fddd05e9d5bff0d1b1d59994a311702b28c287222a3d486bfe",
+  "version": "1.69.2",
+  "notes": "Fix: Motion B-roll and text behind the speaker now install",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.69.2.json.gz",
+  "sha256": "34b0deaccd877a3e0dce8296c62d5934137723f4cdc495aa6a28427375d72398",
   "minShell": 1,
-  "published": "2026-12-10T21:39:38.671Z"
+  "published": "2026-12-11T10:06:13.951Z"
 }
