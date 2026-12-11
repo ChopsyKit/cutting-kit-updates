@@ -1,8 +1,8 @@
 {
-  "version": "1.69.3",
-  "notes": "Fix: the blur behind see-through scenes",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.69.3.json.gz",
-  "sha256": "036a47b1461750c9f5e472aabca97383f0613f511ee1988461760f7a3316618f",
+  "version": "1.69.4",
+  "notes": "Fix: classic pop-ups fit the frame, and highlighted words work",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.69.4.json.gz",
+  "sha256": "5a71d19e117268d71dbedbf8dbc5b669acfae7c4543d64d4445424de10594482",
   "minShell": 1,
-  "published": "2026-12-11T10:27:02.407Z"
+  "published": "2026-12-11T10:48:12.244Z"
 }
