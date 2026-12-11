@@ -1,8 +1,8 @@
 {
-  "version": "1.69.2",
-  "notes": "Fix: Motion B-roll and text behind the speaker now install",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.69.2.json.gz",
-  "sha256": "34b0deaccd877a3e0dce8296c62d5934137723f4cdc495aa6a28427375d72398",
+  "version": "1.69.3",
+  "notes": "Fix: the blur behind see-through scenes",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.69.3.json.gz",
+  "sha256": "036a47b1461750c9f5e472aabca97383f0613f511ee1988461760f7a3316618f",
   "minShell": 1,
-  "published": "2026-12-11T10:06:13.951Z"
+  "published": "2026-12-11T10:27:02.407Z"
 }
