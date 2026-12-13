@@ -1,8 +1,8 @@
 {
-  "version": "1.73.0",
-  "notes": "No more blur behind scenes, and ALL CAPS in your brand",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.73.0.json.gz",
-  "sha256": "c29dd830d1e21192caeeddfd51a67b67a2468893f8fc6245762a354fa4ab5039",
+  "version": "1.74.0",
+  "notes": "Everything in one Cutting kit bin",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.74.0.json.gz",
+  "sha256": "059e0041c14b2c5f919cfd8af17ba0044ee432d733c199a8fa30d248f071863b",
   "minShell": 1,
-  "published": "2026-12-11T15:32:46.634Z"
+  "published": "2026-12-13T15:20:53.470Z"
 }
