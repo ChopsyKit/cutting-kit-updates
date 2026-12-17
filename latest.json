@@ -1,8 +1,8 @@
 {
-  "version": "1.74.0",
-  "notes": "Everything in one Cutting kit bin",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.74.0.json.gz",
-  "sha256": "059e0041c14b2c5f919cfd8af17ba0044ee432d733c199a8fa30d248f071863b",
+  "version": "1.75.0",
+  "notes": "Ultra Animator opens on a new animation",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.75.0.json.gz",
+  "sha256": "3623159f73c6bdd31f5f2034e1445f461e2eb5a937be022ca398d514454cf043",
   "minShell": 1,
-  "published": "2026-12-13T15:20:53.470Z"
+  "published": "2026-12-17T15:00:59.181Z"
 }
