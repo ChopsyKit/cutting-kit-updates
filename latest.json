@@ -1,8 +1,8 @@
 {
-  "version": "1.75.0",
-  "notes": "Ultra Animator opens on a new animation",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.75.0.json.gz",
-  "sha256": "3623159f73c6bdd31f5f2034e1445f461e2eb5a937be022ca398d514454cf043",
+  "version": "1.75.1",
+  "notes": "Fix: Ultra Animator no longer makes an Untitled animation every time it opens",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.75.1.json.gz",
+  "sha256": "52888386e2ab59285b0acc1c4737a14421c69f81b9c533d99bc51ca2a127b6cd",
   "minShell": 1,
-  "published": "2026-12-17T15:00:59.181Z"
+  "published": "2026-12-18T11:27:18.245Z"
 }
