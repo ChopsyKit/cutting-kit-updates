@@ -1,8 +1,8 @@
 {
-  "version": "1.75.1",
-  "notes": "Fix: Ultra Animator no longer makes an Untitled animation every time it opens",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.75.1.json.gz",
-  "sha256": "52888386e2ab59285b0acc1c4737a14421c69f81b9c533d99bc51ca2a127b6cd",
+  "version": "1.76.0",
+  "notes": "New tool: Hook Tester",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.76.0.json.gz",
+  "sha256": "80023d51a282724e4ae98795a4fec6708ccebdf922f71b3c5d3cc4be7f1c9aa1",
   "minShell": 1,
-  "published": "2026-12-18T11:27:18.245Z"
+  "published": "2026-12-21T22:43:17.490Z"
 }
