@@ -1,8 +1,8 @@
 {
-  "version": "1.77.0",
-  "notes": "Matey: pick from stills, custom 3D ideas, and spacing that's measured",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.77.0.json.gz",
-  "sha256": "31f8196d260369bbe614e2be1bb053734b33fe11707fa83d768ecd5238012ed8",
+  "version": "1.78.0",
+  "notes": "Matey starts with ideas, and changes are one click",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.78.0.json.gz",
+  "sha256": "7f07462bd949640ac406a3a86fe12ddf0ecb7734ff061b0777f68907ae61bb17",
   "minShell": 1,
-  "published": "2026-12-21T23:59:00.539Z"
+  "published": "2026-12-22T12:28:04.410Z"
 }
