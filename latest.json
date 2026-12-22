@@ -1,8 +1,8 @@
 {
-  "version": "1.79.0",
-  "notes": "Agentic editing: a team that cuts for you",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.79.0.json.gz",
-  "sha256": "4be81b1c92aa21d41c36d70dcd14bbc3e10e1c5cc5ea1653b45b955ebea3b895",
+  "version": "1.79.1",
+  "notes": "Gaffer answers, and you can see them thinking",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.79.1.json.gz",
+  "sha256": "d5ca6ab3abeafc7e4f5d9600db53154afdd907131a9d71a31414690e7540831d",
   "minShell": 1,
-  "published": "2026-12-22T15:17:01.365Z"
+  "published": "2026-12-22T15:23:49.959Z"
 }
