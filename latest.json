@@ -1,8 +1,8 @@
 {
-  "version": "1.83.0",
-  "notes": "Tidy folders for the team's cuts",
-  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.83.0.json.gz",
-  "sha256": "6047edc6bb365f1909df55b1353865f4ca2a9a9a4367d3be00b0aee357eb1de3",
+  "version": "1.84.0",
+  "notes": "Your editing team, on your phone",
+  "url": "https://raw.githubusercontent.com/ChopsyKit/cutting-kit-updates/main/cck-1.84.0.json.gz",
+  "sha256": "03b5f1dbdbe331ba8a3efde129d005a13eb13b1371438dfa6d5a9205bad0500d",
   "minShell": 1,
-  "published": "2026-12-22T18:02:56.941Z"
+  "published": "2026-12-23T11:43:01.121Z"
 }
